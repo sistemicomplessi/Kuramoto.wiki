@@ -11,6 +11,8 @@ Then, under _Compiler Path_, you can see your compiler: mingw32, mingw64 or othe
 You can now download the correct distribution of SFML from the official site: http://www.sfml-dev.org/download.php.
 After you've downloaded the library, extract it somewhere (it should be called _SFML-[version]_). I reccomend to extract it inside C:\ folder.
 
+## Using SFML
+
 ### 3) Compilation instructions
 Now you can follow [2.3.1 guide](http://www.sfml-dev.org/tutorials/2.1/start-linux.php). Follow the lower half-page of instructions (_Compiling a SFML program_) since gcc is implemented in the same manor.
 **However**, you're using a non-standard path, so either:
