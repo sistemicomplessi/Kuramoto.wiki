@@ -17,8 +17,8 @@ After you've downloaded the library, extract it somewhere (it should be called _
 Now you can follow [2.3.1 guide](http://www.sfml-dev.org/tutorials/2.1/start-linux.php). Follow the lower half-page of instructions (_Compiling a SFML program_) since gcc is implemented in the same manor.
 **However**, you're using a non-standard path, so either:
 1) Make sure to link against the includes directories and libs, using (respectively) -I and -L as stated in the linux guides:<br> 
-`g++ -c main.cpp -IC:\SFML\include` and <br>
-`g++ -o main.o sfml-app -LC:\SFML\lib -lsfml-graphics -lsfml-window -lsfml-system` <br>
+`g++ -c main.cpp -IC:\SFML-2.5.1\include` and <br>
+`g++ -o main.o sfml-app -LC:\SFML-2.5.1\lib -lsfml-graphics -lsfml-window -lsfml-system` <br>
 (assuming your SFML folder was located in your C: drive).
 2) Else (reccomended) add the pathing to your windows environmental pathing.
 
